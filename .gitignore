@@ -1,0 +1,19 @@
+# Build output
+_site/
+
+# Lab caches and outputs
+.cache/
+salidas/
+laboratorios/.cache/
+laboratorios/**/salidas/
+laboratorios/**/.cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
